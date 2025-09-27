@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "406914496647",
+    "project_id": "hustlego-7894f",
+    "storage_bucket": "hustlego-7894f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406914496647:android:5b513dc572039a7b1e2022",
+        "android_client_info": {
+          "package_name": "anis.example"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc3u6EqDYMUh2YdHRe1-b5mM6VRPySfWs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406914496647:android:2106d350748fd4d21e2022",
+        "android_client_info": {
+          "package_name": "anis.example.hustle_go"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc3u6EqDYMUh2YdHRe1-b5mM6VRPySfWs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
